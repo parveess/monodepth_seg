@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+opencv-python
+numpy
+matplotlib
+onnx
+onnxruntime
+onnxruntime-gpu; platform_system == "Linux" # Optional, but good for performance
+pillow
